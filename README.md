@@ -1,4 +1,4 @@
 # Predicting monthly export commodity volumes using tree models and sequence models
-## This is the repository for my MSc thesis at the African Institute for Mathematical Sciences (AIMS) Ghana.
+## This is the repository for my MSc thesis at the African Institute for Mathematical Sciences (AIMS), Ghana.
 
 Predicting monthly export commodity volumes is a critical challenge for resource-dependent economies such as Ghana, where cocoa, gold, and petroleum collectively account for the majority of foreign exchange earnings and fiscal revenue. This study develops and evaluates a comparative forecasting framework that applies four models — Prophet, Random Forest, XGBoost, and an Encoder-Decoder Long Short-Term Memory (LSTM) network to monthly export volume data for all three commodities over the period 2010 to 2025. The data was sourced from the Ghana Statistical Service and UN Comtrade and augmented with World Bank commodity prices (Pink Sheet) and Bank of Ghana exchange rate data. Models are evaluated using RMSE and MAPE at forecast horizons of 1, 3, 6, and 12 months ahead under a strict walk-forward temporal validation protocol. 
